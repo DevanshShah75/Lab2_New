@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mon application</string>
+    <string name="welcome_message">Bienvenue dans notre application!</string>
+    <string name="hello_world">Bonjour le monde!</string>
+    <string name="button_text">Cliquez-moi</string>
+    <string name="description">Ceci est une application géniale!</string>
+</resources>

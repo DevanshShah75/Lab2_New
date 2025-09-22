@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">G\'day Mate App</string>
+    <string name="welcome_message">G\'day! Welcome to our bonzer app, mate!</string>
+    <string name="hello_world">G\'day World!</string>
+    <string name="button_text">Fair dinkum button</string>
+    <string name="description">This is a ripper of an app, no worries!</string>
+</resources>
